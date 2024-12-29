@@ -1,5 +1,7 @@
-# **Working with different devices**
+# **Device-Specific Branching Strategy**
 > This repository uses a branch-based workflow to manage custom configurations on a per-device basis. The desktop and laptop branches contain specific configurations, while the main branch acts as the consolidated base for stable and tested configurations. Changes are first developed and tested in the specific branches, and once validated, they are merged into main. This approach ensures a clean, organized and adaptable environment for each device.
+
+***
 
 1. Clone the repository (default: `main`)
 ```
