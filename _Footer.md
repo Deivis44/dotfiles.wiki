@@ -1,4 +1,4 @@
-# Workflow
+## **Working with different devices**
 
 1. Clone the repository (default: `main`)
 ```
