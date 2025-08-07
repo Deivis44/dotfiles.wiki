@@ -7,8 +7,6 @@ Thank you for your interest in contributing to this dotfiles project! Your help 
 ### 🐛 Report Bugs
 
 - Use the [GitHub Issues](https://github.com/Deivis44/dotfiles/issues) to report bugs
-- Include information about your system (distribution, version, shell)
-- Describe the steps to reproduce the issue
 
 ### ✨ Suggest Improvements
 

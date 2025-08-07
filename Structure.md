@@ -10,5 +10,5 @@ This section describes the general organization of the repository.
 
 Quick Links:
 
-- [[Usage]] – Guide for using the scripts.
-- [[Scripts/stow-links]] – Detailed documentation for the symbolic links script.
+- [Usage Guide](Usage.md) – Guide for using the scripts.
+- [stow-links Script](Scripts/stow-links.md) – Detailed documentation for the symbolic links script.

@@ -56,4 +56,4 @@ This section describes how to use the scripts in this project.
   ./Scripts/stow-links.sh 3
   ```
 
-> More details in [[Scripts/stow-links]].
+> More details in [stow-links Script](Scripts/stow-links.md).

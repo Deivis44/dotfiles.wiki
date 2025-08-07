@@ -32,4 +32,4 @@ Simply run `git pull` in the repository directory. Changes will automatically re
 
 ## How do I contribute to the project?
 
-Check the [contribution guide](Contributing.md) to learn how to collaborate.
+Check the [Contribution Guide](Contributing.md) to learn how to collaborate.
