@@ -1,59 +1,59 @@
 # Usage
 
-Esta sección describe cómo usar los scripts de este proyecto.
+This section describes how to use the scripts in this project.
 
-## Requisitos previos
+## Prerequisites
 
-- Bash 4+ (para arrays asociativos)
-- Permisos de lectura en `~/dotfiles-dev/Config`
-- Tener copiado el contenido de configuración en carpetas bajo `Config/`
+- Bash 4+ (for associative arrays)
+- Read permissions for `~/dotfiles/Config`
+- Ensure the configuration content is copied into folders under `Config/`
 
-## Ejecución del script `stow-links.sh`
+## Running the `stow-links.sh` Script
 
-1. Asegúrate de que la variable `DOTFILES_DIR` en el script apunte a tu carpeta de dotfiles (`~/dotfiles-dev/Config`).
-2. Dale permisos de ejecución:
+1. Make sure the `DOTFILES_DIR` variable in the script points to your dotfiles folder (`~/dotfiles/Config`).
+2. Grant execution permissions:
 
    ```bash
    chmod +x Scripts/stow-links.sh
    ```
 
-3. Ejecuta el script y selecciona una opción:
+3. Run the script and select an option:
 
    ```bash
    ./Scripts/stow-links.sh
    ```
 
 
-### Opciones del menú
+### Menu Options
 
-- **1) Aplicar enlaces**: Pregunta uno por uno y crea symlinks.
-- **2) Estado general**: Muestra archivos/carpetas, estado de enlaces con símbolos:
-  - ✅ Existente y correcto
-  - ⚠️ Existente pero desviado
-  - ❌ Faltante
-- **3) Dry-run**: Indica qué enlaces se crearían sin efectos.
-- **4) Ayuda**: Muestra esta pantalla.
+- **1) Apply Links**: Prompts one by one and creates symlinks.
+- **2) General Status**: Displays files/folders and link statuses with symbols:
+  - ✅ Existing and correct
+  - ⚠️ Existing but diverged
+  - ❌ Missing
+- **3) Dry-run**: Shows which links would be created without making changes.
+- **4) Help**: Displays this screen.
 
-## Ejemplos
+## Examples
 
-- Aplicar todos los enlaces:
+- Apply all links:
 
   ```bash
   ./Scripts/stow-links.sh 1
   ```
 
 
-- Verificar estado sin cambios:
+- Check status without changes:
 
   ```bash
   ./Scripts/stow-links.sh 2
   ```
 
 
-- Simular cambios:
+- Simulate changes:
 
   ```bash
   ./Scripts/stow-links.sh 3
   ```
 
-> Más detalles en [[Scripts/stow-links]].
+> More details in [[Scripts/stow-links]].

@@ -1,14 +1,14 @@
-# Estructura del Repositorio
+# Repository Structure
 
-Esta sección describe la organización general del repositorio.
+This section describes the general organization of the repository.
 
-- `Config/` – Contiene las configuraciones originales heredadas y personalizadas.
-- `Scripts/` – Scripts de automatización (ej. `stow-links.sh`).
-- `Resources/` – Imágenes, fuentes y otros recursos estáticos.
-- `Workflow/` – Backups y configuraciones generadas en runtime.
-- `README.md` – Sobrevista del proyecto.
+- `Config/` – Contains original and customized configurations.
+- `Scripts/` – Automation scripts (e.g., `stow-links.sh`).
+- `Resources/` – Images, fonts, and other static resources.
+- `Workflow/` – Backups and runtime-generated configurations.
+- `README.md` – Project overview.
 
-Enlaces rápidos:
+Quick Links:
 
-- [[Usage]] – Guía de uso de los scripts.
-- [[Scripts/stow-links]] – Documentación detallada del script de enlaces.
+- [[Usage]] – Guide for using the scripts.
+- [[Scripts/stow-links]] – Detailed documentation for the symbolic links script.

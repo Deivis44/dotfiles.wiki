@@ -1,35 +1,35 @@
-# Preguntas Frecuentes (FAQ)
+# Frequently Asked Questions (FAQ)
 
-## ¿Qué son los dotfiles?
+## What are dotfiles?
 
-Los dotfiles son archivos de configuración para herramientas de línea de comandos y aplicaciones. Su nombre proviene del punto (.) que los precede, haciéndolos archivos ocultos en sistemas Unix/Linux.
+Dotfiles are configuration files for command-line tools and applications. Their name comes from the dot (.) that precedes them, making them hidden files in Unix/Linux systems.
 
-## ¿Cómo funcionan los enlaces simbólicos?
+## How do symbolic links work?
 
-Un enlace simbólico (symlink) es un archivo especial que apunta a otro archivo o directorio. Permite mantener las configuraciones en un repositorio centralizado mientras las aplicaciones las leen desde sus ubicaciones esperadas.
+A symbolic link (symlink) is a special file that points to another file or directory. It allows configurations to be stored in a centralized repository while applications read them from their expected locations.
 
-## ¿Qué pasa si ya tengo configuraciones?
+## What if I already have configurations?
 
-El script `stow-links.sh` detecta archivos existentes y te pregunta si quieres crear un backup antes de reemplazarlos.
+The `stow-links.sh` script detects existing files and asks if you want to create a backup before replacing them.
 
-## ¿Puedo usar solo algunas configuraciones?
+## Can I use only some configurations?
 
-Sí, el script es interactivo. Puedes elegir qué configuraciones aplicar cuando ejecutes `stow-links.sh`.
+Yes, the script is interactive. You can choose which configurations to apply when running `stow-links.sh`.
 
-## ¿Funciona en distribuciones que no sean Arch?
+## Does it work on distributions other than Arch?
 
-El instalador completo (`full_installer_v2.sh`) está optimizado para Arch Linux, pero las configuraciones individuales funcionan en cualquier distribución Linux.
+The full installer (`full_installer_v2.sh`) is optimized for Arch Linux, but individual configurations work on any Linux distribution.
 
-## ¿Cómo actualizo las configuraciones?
+## How do I update the configurations?
 
-Simplemente haz `git pull` en el directorio del repositorio. Los cambios se reflejarán automáticamente gracias a los enlaces simbólicos.
+Simply run `git pull` in the repository directory. Changes will automatically reflect thanks to the symbolic links.
 
-## ¿Qué hago si algo se rompe?
+## What should I do if something breaks?
 
-1. Revisa los backups en `~/.config/backup/`
-2. Usa `stow-links.sh` opción 2 para verificar el estado
-3. Restaura manualmente los archivos originales si es necesario
+1. Check backups in `~/.config/backup/`
+2. Use the `stow-links.sh` option 2 to verify the status
+3. Manually restore the original files if necessary
 
-## ¿Cómo contribuyo al proyecto?
+## How do I contribute to the project?
 
-Consulta la [guía de contribuciones](Contributing.md) para saber cómo colaborar.
+Check the [contribution guide](Contributing.md) to learn how to collaborate.
