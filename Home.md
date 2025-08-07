@@ -51,37 +51,6 @@ This project offers:
 - **Interactive Scripts**: User-friendly scripts for managing symbolic links and installations.
 - **Visual Customization**: Includes themes, wallpapers, and fonts for a personalized experience.
 
-## 🛠️ Main Scripts
-
-### [`stow-links.sh`](Scripts/stow-links.md)
-
-This script manages symbolic links for dotfiles interactively. It is ideal for maintaining consistent configurations across different systems.
-
-**Features:**
-- ✅ Verify the status of existing links.
-- 🔗 Interactive creation of symlinks.
-- 🧪 Dry-run mode for testing without applying changes.
-- 📊 Visual status with emojis for better understanding.
-
-**Usage Example:**
-```bash
-./Scripts/stow-links.sh apply
-```
-
-### [`full_installer_v2.sh`](Scripts/full_installer.md)
-
-This script automates the installation and configuration of the entire system, including packages, symbolic links, and additional scripts.
-
-**Features:**
-- 📦 Automatic installation of essential packages.
-- 🔗 Symbolic link setup using `stow-links.sh`.
-- ⚙️ Execution of custom scripts for advanced customization.
-
-**Usage Example:**
-```bash
-./Scripts/full_installer_v2.sh
-```
-
 ## 🖼️ Expanded Screenshots
 
 | Window Manager | Terminal | Music Player |
